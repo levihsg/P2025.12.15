@@ -8,6 +8,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using NUnit.Framework;
+using NUnit;
 
 namespace P2025._12._15
 {
@@ -19,6 +21,12 @@ namespace P2025._12._15
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        private void szamol_Click(object sender, RoutedEventArgs e)
+        {
+            DateTime now = DateTime.Now;
+            szulev.Content = $"Születési éved: {Date.Year - Convert.ToInt16(eletkor.Text)}";
         }
     }
 }
